@@ -1,0 +1,8 @@
+{
+  "name": "Remix Meridian",
+  "description": "A comprehensive, multilingual AI assistant powered by Gemini for studies, coding, writing, brainstorming, and general knowledge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
